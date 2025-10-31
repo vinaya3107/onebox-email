@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@elastic/elasticsearch": "^9.2.0",
+    "axios": "^1.13.1",
+    "mailparser": "^3.7.5",
+    "node-imap": "^0.9.6",
+    "openai": "^6.7.0"
+  }
+}
